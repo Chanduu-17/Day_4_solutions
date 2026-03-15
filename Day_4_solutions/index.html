@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spring Flowers School</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>🌸 Spring Flowers School</h2>
+</header>
+
+<!-- LOGIN SECTION -->
+<section id="loginSection" class="container">
+    <h2>Student Login</h2>
+
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button onclick="login()">Login</button>
+    <button onclick="showRegister()">Register</button>
+
+    <p id="errorMsg" class="error"></p>
+</section>
+
+<!-- REGISTER SECTION -->
+<section id="registerSection" class="container hidden">
+    <h2>Student Registration</h2>
+
+    <input type="text" id="regUsername" placeholder="Enter Username">
+    <input type="password" id="regPassword" placeholder="Enter Password">
+
+    <button onclick="register()">Register</button>
+    <button onclick="backToLogin()">Back to Login</button>
+
+    <p id="regMsg" class="error"></p>
+</section>
+
+<!-- WELCOME SECTION -->
+<section id="welcomeSection" class="container hidden">
+    <h2>Welcome Student 🎉</h2>
+    <button onclick="openMonthly()">Monthly Chart</button>
+    <button onclick="logout()">Logout</button>
+</section>
+
+<!-- MONTHLY ACTIVITY SECTION -->
+<section id="monthlySection" class="container hidden">
+    <h2>Monthly Activities</h2>
+
+    <select id="subjectSelect" onchange="filterActivities()">
+        <option value="All">Select Subject</option>
+        <option value="Maths">Maths</option>
+        <option value="Science">Science</option>
+        <option value="English">English</option>
+    </select>
+
+    <div id="activityContainer"></div>
+
+    <button onclick="backToWelcome()">Back</button>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
